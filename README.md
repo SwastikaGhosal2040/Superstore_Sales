@@ -116,4 +116,4 @@
 
 ## 8. Deliverables
 
-`superstore_eda.ipynb` (cleaning → EDA → tests → insights) and a 1-page executive summary with these recommendations.
+[`superstore_eda.ipynb`](https://github.com/SwastikaGhosal2040/Superstore_Sales/blob/main/superstore_eda.ipynb) (cleaning → EDA → tests → insights) and a [1-page executive summary](https://github.com/SwastikaGhosal2040/Superstore_Sales/blob/main/executive_summary.pdf) with these recommendations.
