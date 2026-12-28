@@ -20,6 +20,19 @@
 5. Is profit concentrated in a few customers?
 6. Is there seasonality?
 
+**Answers** (full analysis in the [notebook](https://github.com/SwastikaGhosal2040/Superstore_Sales/blob/main/superstore_eda.ipynb))
+
+| # | Answer | Notebook section |
+|---|---|---|
+| 1 | **Both grew.** Sales rose from $484k (2014) to $733k (2017), with a small dip in 2015. Profit rose every year, from $50k to $93k. | 3.5 |
+| 2 | **All three categories are profitable, but Furniture has only a 2.5% margin.** Tables (−$17.7k), Bookcases (−$3.5k) and Supplies (−$1.2k) lose money. Copiers, Phones and Accessories earn the most. | 3.2 |
+| 3 | **No region loses money overall, but ten states do,** led by Texas (−$25.7k) and Ohio (−$17.0k). These states have high average discounts (28–39%). Central is the weakest region, with a 7.9% margin. | 3.3 |
+| 4 | **Higher discounts go with lower profit.** Average profit per line is $67 with no discount, $27 at 1–20%, and negative above 20%. Lines discounted above 20% lost $135k in total. | 3.4, 4 |
+| 5 | **Yes.** The most profitable 20% of customers bring in about 82% of net profit, while 155 of 793 customers are loss-making. | 3.6 |
+| 6 | **Yes.** September, November and December bring in about 43% of sales. February is the weakest month (2.6%). | 3.5 |
+
+*The data shows that high discounts and losses occur together. It does not prove that discounts cause the losses.*
+
 ## 2. Dataset
 
 `Sample_Superstore.csv`: 9,994 order lines × 21 columns. No missing values.
@@ -101,7 +114,7 @@
 4. **Discounting destroys profit:** lines discounted ≥ 30% are **13.9% of lines but lose $135k** in total. Average profit per line goes from +$67 at 0% to **−$311 at 50%**.
 5. **Regions:** West has a 14.9% margin, East 13.5%, South 11.9%, **Central only 7.9%**. Central also has the **highest average discount (24%)** vs West 11%.
 6. **States:** **Texas −$25.7k** (average discount 37%), Ohio −$17.0k, Pennsylvania −$15.6k, Illinois −$12.6k. California (+$76k) and New York (+$74k) carry the profit.
-7. **Customers:** the top 20% of customers produce **81% of profit** (but only 48% of sales). **155 customers are net loss-making.**
+7. **Customers:** the top 20% of customers produce **82% of profit** (but only 41% of sales). **155 customers are net loss-making.**
 8. **Seasonality:** November (15.3%), December (14.2%) and September (13.4%) together are ~43% of annual sales; February is the weakest (2.6%).
 9. **Segments and ship modes** have similar margins (11.5%–14%). They aren't the main lever.
 
@@ -111,7 +124,7 @@
 2. **Fix or drop Tables and Bookcases:** renegotiate supplier costs, raise prices, or bundle them with profitable chairs and furnishings.
 3. **Central-region pricing review:** bring its 24% average discount in line with the West (11%). Closing that gap is the biggest single margin lever in the region.
 4. **Grow the winners:** promote Copiers, Phones, Accessories and Paper (high margin) in campaigns and cross-sells.
-5. **Customer strategy:** protect the top 20% (81% of profit) with account management; review pricing for the 155 loss-making customers.
+5. **Customer strategy:** protect the top 20% (82% of profit) with account management; review pricing for the 155 loss-making customers.
 6. **Plan inventory and staff for Sep–Dec,** which holds ~43% of annual sales.
 
 ## 8. Deliverables
